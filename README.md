@@ -20,7 +20,7 @@ The main proofs examined in the thesis are:
 - **Kempe's Error and the Five Color Theorem:** Reconstruction of Kempe's inductive argument via Kempe chains, an explanation of why simultaneous color swapping fails in the degree-5 case using the Fritsch Graph as a minimal counterexample, and a complete proof of Heawood's Five Color Theorem ($\chi(G) \le 5$).
 - **The 1996 Proof (Robertson, Sanders, Seymour, and Thomas):** Analysis of the proof by contradiction based on three results:
   - **Theorem 1 – Internal 6-Connectivity (Birkhoff, 1913):** *Every minimal counterexample is an internally 6-connected triangulation.*
-  - **Theorem 2 – Reducibility:** *No minimal counterexample contains one of the 633 good (reducible) configurations.* The thesis defines configurations, free completions, consistency, D-reducibility, and C-reducibility (with safe reducers), working through the explicit reduction of the Birkhoff Diamond.
+  - **Theorem 2 – Reducibility:** *No minimal counterexample contains one of the 633 good (reducible) configurations.* The thesis defines configurations, ring-size, free completions, consistency, D-reducibility, and C-reducibility (with safe reducers), working through the explicit reduction of the Birkhoff Diamond.
   - **Theorem 3 – Unavoidability:** *Every internally 6-connected triangulation contains a good configuration.* Using 32 discharging rules and total charge conservation ($\sum_{v \in V(T)} \Theta_T(v) = 120$), at least one vertex ends up with positive charge, which forces one of the unavoidable configurations in its neighborhood.
 
 The final chapter looks at related open problems and generalizations, such as Hadwiger's Conjecture and chromatic polynomials, along with the debate around computer-assisted proofs in mathematics.
