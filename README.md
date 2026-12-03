@@ -32,3 +32,24 @@ The final chapter looks at related open problems and generalizations, such as Ha
 - `Pilan_Riccardo.pdf` – Complete BSc thesis (Italian).
 - `Presentazione_Pilan_Riccardo.pdf` – Defense presentation slides (Italian).
 - `latex/` – LaTeX source files (`Tesi.tex`, `Presentazione.tex`, `bibliografia.bib`) and graphic assets needed for compilation.
+
+### Compilation
+
+To compile the thesis from `latex/` (uses `biblatex`/`biber` and the `frontespizio` package, which requires compiling the auto-generated `Tesi-frn.tex` after the first pass):
+
+```bash
+cd latex
+pdflatex Tesi.tex
+pdflatex Tesi-frn.tex
+biber Tesi
+pdflatex Tesi.tex
+pdflatex Tesi.tex
+```
+
+To compile the defense slides:
+
+```bash
+cd latex
+pdflatex Presentazione.tex
+pdflatex Presentazione.tex
+```
