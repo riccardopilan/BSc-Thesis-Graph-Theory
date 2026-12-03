@@ -10,32 +10,25 @@
 
 ---
 
-## Extended Abstract
+## Overview
 
-This thesis presents a historical and theoretical analysis of the Four Color Theorem, examining both its foundational role in the development of Graph Theory and the structure of its computer-assisted proofs. It traces the problem from Francis Guthrie's 1852 conjecture and the early flawed proofs by Kempe (1879) and Tait (1880), through key structural advances by Birkhoff, Whitney, and Heesch, up to Appel and Haken's 1976 proof and the simplified 1996 proof by Robertson, Sanders, Seymour, and Thomas.
+This thesis covers the history and mathematical structure of the Four Color Theorem, from Francis Guthrie's 1852 conjecture to modern computer-assisted proofs. It traces the early flawed attempts by Kempe (1879) and Tait (1880), the structural contributions of Birkhoff, Whitney, and Heesch, Appel and Haken's 1976 proof, and the simplified 1996 proof by Robertson, Sanders, Seymour, and Thomas.
 
-On the theoretical side, the work formalizes the translation of the planar map-coloring problem into vertex coloring via dual graphs. It introduces fundamental Graph Theory concepts—including planarity, Kuratowski's Theorem, Euler's Formula ($V - E + F = 2$), and the reduction of minimal counterexamples to maximal planar graphs (triangulations).
+The first part formalizes the reduction from planar map coloring to vertex coloring via dual graphs, introducing planarity, Kuratowski's Theorem, Euler's Formula ($V - E + F = 2$), and the restriction of minimal counterexamples to triangulations.
 
-Key mathematical results and proofs analyzed in detail include:
-* **Kempe's Error and Heawood's Five Color Theorem:** A rigorous reconstruction of Kempe's inductive proof using Kempe chains, showing how simultaneous color inversion fails in the degree-5 case through the **Fritsch Graph** (minimal counterexample), followed by a complete proof of Heawood's Five Color Theorem ($\chi(G) \le 5$).
-* **The Proof by Robertson, Sanders, Seymour, and Thomas (1996):** A breakdown of the proof by contradiction structured around three main theorems:
-  * **Theorem 1 – Internal 6-Connectivity (Birkhoff, 1913):** *Every minimal counterexample is an internally 6-connected triangulation.*
-  * **Theorem 2 – Reducibility:** *No minimal counterexample contains a good configuration (one of the 633 reducible configurations).* Supported by the formal definitions of configurations, free completions, consistency, D-reducibility, and C-reducibility (with safe reducers), illustrated through the explicit reduction of the **Birkhoff Diamond**.
-  * **Theorem 3 – Unavoidability:** *Every internally 6-connected triangulation contains a good configuration.* Established through 32 discharging rules and the conservation of total charge ($\sum_{v \in V(T)} \Theta_T(v) = 120$), guaranteeing the existence of a positively charged vertex whose neighborhood contains one of these configurations.
+The main proofs examined in the thesis are:
+- **Kempe's Error and the Five Color Theorem:** Reconstruction of Kempe's inductive argument via Kempe chains, an explanation of why simultaneous color swapping fails in the degree-5 case using the Fritsch Graph as a minimal counterexample, and a complete proof of Heawood's Five Color Theorem ($\chi(G) \le 5$).
+- **The 1996 Proof (Robertson, Sanders, Seymour, and Thomas):** Analysis of the proof by contradiction based on three results:
+  - **Theorem 1 – Internal 6-Connectivity (Birkhoff, 1913):** *Every minimal counterexample is an internally 6-connected triangulation.*
+  - **Theorem 2 – Reducibility:** *No minimal counterexample contains one of the 633 good (reducible) configurations.* The thesis defines configurations, free completions, consistency, D-reducibility, and C-reducibility (with safe reducers), working through the explicit reduction of the Birkhoff Diamond.
+  - **Theorem 3 – Unavoidability:** *Every internally 6-connected triangulation contains a good configuration.* Using 32 discharging rules and total charge conservation ($\sum_{v \in V(T)} \Theta_T(v) = 120$), at least one vertex ends up with positive charge, which forces one of the unavoidable configurations in its neighborhood.
 
-The thesis concludes by addressing open problems and generalizations—most notably Hadwiger's Conjecture and chromatic polynomials—and reflecting on the theorem's legacy as the milestone that inaugurated computer-assisted proofs in mathematics.
-
----
-
-## Key Mathematical Concepts Covered
-* **Graph Theory Fundamentals:** Planarity, dual graphs, Kuratowski's Theorem, Euler's Formula, chromatic number.
-* **Kempe Chains:** Cyclic and non-cyclic alternating paths, Fritsch Graph counterexample, Five Color Theorem.
-* **Structural Reductions:** Minimal counterexamples, triangulations, separating cycles, internal 6-connectivity.
-* **Configurations & Discharging Method:** Ring-size, free completions, D-reducibility and C-reducibility, discharging rules.
+The final chapter looks at related open problems and generalizations, such as Hadwiger's Conjecture and chromatic polynomials, along with the debate around computer-assisted proofs in mathematics.
 
 ---
 
 ## Repository Structure
-* `Pilan_Riccardo.pdf` – Complete BSc thesis (Italian).
-* `Presentazione_Pilan_Riccardo.pdf` – Defense presentation slides (Italian).
-* `latex/` – Complete LaTeX source files (`Tesi.tex`, `Presentazione.tex`, `bibliografia.bib`) and all required graphic assets for compilation.
+
+- `Pilan_Riccardo.pdf` – Complete BSc thesis (Italian).
+- `Presentazione_Pilan_Riccardo.pdf` – Defense presentation slides (Italian).
+- `latex/` – LaTeX source files (`Tesi.tex`, `Presentazione.tex`, `bibliografia.bib`) and graphic assets needed for compilation.
